@@ -1,5 +1,12 @@
 # ModReady changelog
 
+## v1.2.1 — 2026-11-15
+
+Updated for Bannerlord 1.5.7 (War Sails 1.3.7). Steam Workshop.
+
+- Rebuilt against Bannerlord 1.5.7 and verified in game (self-test clean, no load exceptions)
+- Covers mods built for UIExtenderEx 3.0.3, MCM 5.13.1, ButterLib 2.12 and Harmony 2.4.2
+
 ## v1.2.0 — 2026-11-02
 
 Updated for Bannerlord 1.4.8 mods. Steam Workshop.
