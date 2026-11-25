@@ -1,0 +1,17 @@
+Nexus summary (168 chars, limit 300):
+Harmony, UIExtenderEx, ButterLib and MCM in one install: the shared modules most Bannerlord mods need. Warns at the main menu if a second copy of one of them is active.
+
+Main file ModReady-v1.2.2.zip (206 chars, limit 255):
+Harmony, UIExtenderEx, ButterLib, MCM + ModReady in one install. New: warns when a second copy of one of them is active. Extract the Modules folder into your Bannerlord folder, merge, enable all five, play.
+
+Optional file ModReady-Harmony-v1.2.2.zip (172 chars):
+Harmony module only, for players who already have the other three. New: second-copy warning. Extract the Modules folder into your Bannerlord folder, merge, enable it, play.
+
+Optional file ModReady-UIExtenderEx-v1.2.2.zip (177 chars):
+UIExtenderEx module only, for players who already have the other three. New: second-copy warning. Extract the Modules folder into your Bannerlord folder, merge, enable it, play.
+
+Optional file ModReady-ButterLib-v1.2.2.zip (174 chars):
+ButterLib module only, for players who already have the other three. New: second-copy warning. Extract the Modules folder into your Bannerlord folder, merge, enable it, play.
+
+Optional file ModReady-MCM-v1.2.2.zip (168 chars):
+MCM module only, for players who already have the other three. New: second-copy warning. Extract the Modules folder into your Bannerlord folder, merge, enable it, play.

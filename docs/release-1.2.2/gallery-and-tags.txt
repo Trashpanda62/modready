@@ -1,0 +1,12 @@
+Nexus gallery (screenshots/, all real game captures from Bannerlord 1.5.7, 2240x1400; main image = header/modready-header-16x9.png, AI-generated art, credited on the page):
+01-second-copy-warning.png        The new pop-up on the main menu (test setup with a second Harmony copy)
+02-mod-configuration-sub-systems.png  Options > Mod Configuration, ButterLib Sub Systems page and the Send Bug Report button
+03-options-mod-configuration-tab.png  The Mod Configuration tab in Options
+04-presets-dropdown.png           Preset dropdown on a settings page
+05-search-by-mod-name.png         Search box filtering the mod list
+06-report-a-bug-prompt.png        The Send Bug Report prompt (nothing is sent until you press Run + Open GitHub)
+No video yet. A short demo (main menu pop-up, Mod Configuration, search) is the next item for the page standard.
+
+Suggested Nexus tags: Utility, Library, Mod Configuration Menu (MCM), Quality of Life, Singleplayer, Harmony, UIExtenderEx, ButterLib, English, Modding Tools.
+Nexus Requirements list: none required (BLSE optional). Optional files: the four single-module zips.
+Workshop: preview image per item is set by the uploader (workshop\ModReady-*-thumb.png); add screenshots 01-06 in the Steam UI after upload.

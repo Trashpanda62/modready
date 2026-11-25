@@ -15,12 +15,9 @@ is four modules — so it's four items + a Collection, the same shape as ModRead
 | ModReady — ButterLib | `Bannerlord.ButterLib` |
 | ModReady — MCM | `Bannerlord.MBOptionScreen` |
 
-These four module **IDs are identical** to your existing standalone
-`ModReady — Harmony/UIExtenderEx/ButterLib/MCM` Workshop items. Two Workshop
-items publishing the same module ID = a duplicate-module conflict for anyone
-subscribed to both. **The plan is to make ModReady's the canonical dependency
-items and retire the old ModReady ones** (see step 4). Keep the **ModReady main
-module** item — only the four ModReady *dependency* items get retired.
+These four module IDs are the same as the original BUTR Workshop items. A player who
+subscribes to both sets has two copies of each module. ModReady 1.2.2 detects this at
+the main menu and tells the player which copy to remove.
 
 ## One-time prep
 
@@ -38,7 +35,7 @@ module** item — only the four ModReady *dependency* items get retired.
 ## Tags (all four items)
 
 Type **Utility** · Setting **Native** · Game Mode **Singleplayer**
-(MCM also adds **Multiplayer**) · Compatible Version **v1.4.0 through v1.4.6**
+(MCM also adds **Multiplayer**) · Compatible Version **v1.4.0 through v1.5.7**
 (one `<Tag>` per version — ModReady runs on the whole range, so every version
 from 1.4.0 up is listed).
 Confirm the version-tag strings against the Workshop "Browse by Tag" list when you
@@ -74,36 +71,27 @@ subscribe to the Collection so they get all four. Cross-link the Collection URL
 on the [Nexus page](https://www.nexusmods.com/mountandblade2bannerlord) and put
 your Nexus/GitHub links in the Steam descriptions.
 
-## Step 4 — retire the old ModReady dependency items
+## Updating (current release 1.2.2)
 
-For each of the four old items below, open its Workshop page → Edit → set
-**Visibility = Hidden** (hiding stops new subscriptions; existing subscribers are
-unaffected). **Leave the ModReady main item Public.**
+The four Workshop items already exist (Harmony 3747619959, UIExtenderEx 3747620095,
+ButterLib 3747620149, MCM 3747620191). Never retire, hide, rename or re-create an item
+and never change a module ID. Each release has one ship file per item:
 
-| Old item | ID |
-|---|---|
-| ModReady — Harmony | 3741428196 |
-| ModReady — UIExtenderEx | 3741428357 |
-| ModReady — ButterLib | 3741428541 |
-| ModReady — MCM | 3741428715 |
-
-**Heads-up:** those four items are also in your existing "ModReady (Early
-Dependencies)" Collection. After hiding them, edit that Collection to point at
-the four **ModReady** dependency items instead (same DLLs) so the ModReady
-Collection still resolves for new users. One canonical set of dependency items,
-no duplicate module IDs.
-
-## Updating later (new ModReady version)
-
-Once the `<ItemId>` fields are filled in, bump `<ChangeNotes>` in each
-`workshop\WorkshopUpdate-*.xml` and run from `…\bin\Win64_Shipping_Client`:
+1. Build: `framework\scripts\Build-Phase1.ps1 -Version <ver> -SkipDeploy`.
+2. Copy `framework\dist\Modules` to `dist<ver>-ship\Modules` (the ship files point there).
+3. Run from `...in\Win64_Shipping_Client`, one per item:
 
 ```
-TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopUpdate-Harmony.xml"
-TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopUpdate-UIExtenderEx.xml"
-TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopUpdate-ButterLib.xml"
-TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopUpdate-MCM.xml"
+TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopShip-v<ver>-Harmony.xml"
+TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopShip-v<ver>-UIExtenderEx.xml"
+TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopShip-v<ver>-ButterLib.xml"
+TaleWorlds.MountAndBlade.SteamWorkshop.exe "C:\dev\modready\workshop\WorkshopShip-v<ver>-MCM.xml"
 ```
+
+The ship files carry the item description, change note, preview image and tags. The
+description texts are generated together with the Nexus text in `docs
+elease-<ver>\`.
+Extra screenshots are added on the item page in Steam (the uploader sets only the preview image).
 
 ## Licensing / credit
 

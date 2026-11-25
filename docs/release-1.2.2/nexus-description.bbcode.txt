@@ -1,0 +1,113 @@
+[size=4][b]ModReady: Harmony, UIExtenderEx, ButterLib and MCM in one install[/b][/size]
+If a mod shows a red screen that says Harmony, ButterLib, UIExtenderEx or MCM is missing, this is the fix. ModReady installs the four shared modules that most Bannerlord mods need. Download once, extract, enable, play.
+
+[b]Features[/b]
+[list]
+[*]Harmony, UIExtenderEx, ButterLib and MCM (Mod Configuration Menu) as ready-made modules with the standard module IDs, so every mod that depends on them finds them.
+[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 load without changes.
+[*]NEW in 1.2.2: a pop-up at the main menu when a second copy of one of these four libraries is active. It names the copy and says which one to remove.
+[*]Mod Configuration screen in Options with sliders, dropdowns, toggles and hover hints. Settings that a mod declares in its SubModule.xml are shown too.
+[*]Crash protection: when a game update breaks another mod's patch, ModReady logs it and keeps the game running where it can.
+[*]Windows-blocked mod DLLs load without you having to unblock them by hand.
+[*]Works on Steam and on Game Pass / Microsoft Store.
+[/list]
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Mount & Blade II: Bannerlord, single player, game version 1.4.0 to 1.5.7 (checked on 1.5.7 with War Sails).
+[*]Nothing else. BLSE is optional: ModReady loads through the normal launcher.
+[*]Do NOT install the original BUTR copies of Harmony, UIExtenderEx, ButterLib or MCM next to ModReady. See the duplicate warning section below.
+[/list]
+
+[size=4][b]Installation (manual)[/b][/size]
+[list=1]
+[*]Download [i]ModReady-v1.2.2.zip[/i] from the Files tab.
+[*]Open the zip. Copy its [i]Modules[/i] folder into your Bannerlord folder (the one that contains [i]bin[/i] and [i]Modules[/i]). Merge when asked.
+[*]If Windows blocked the zip, right-click it, choose Properties and tick Unblock before extracting.
+[*]Start the launcher. Turn on [i]Harmony[/i], [i]UIExtenderEx[/i], [i]ButterLib[/i], [i]MCM[/i] and [i]ModReady[/i]. The launcher sorts them by their dependencies, so the four libraries end up above your other mods.
+[*]Turn on your other mods below them and press Play.
+[/list]
+[b]Vortex:[/b] install the main file with Vortex, press Deploy, then follow steps 4 and 5 in the launcher.
+[b]Steam Workshop:[/b] subscribe to the four ModReady items (Harmony, UIExtenderEx, ButterLib, MCM) and follow steps 4 and 5. Do not use the Workshop items and this manual install at the same time: that gives two copies of every library.
+
+[b]Optional files:[/b] the Files tab also has each of the four modules as a single zip, for players who already have the other three and only need one.
+
+[size=4][b]How to use[/b][/size]
+[list]
+[*]Settings: in the game open [i]Options[/i], then the [i]Mod Configuration[/i] tab. Every mod that registers settings with MCM appears there.
+[*]Logs: [i]Modules\Bannerlord.Harmony\runtime.log[/i] in your Bannerlord folder. Steam Workshop installs keep it in one of the ModReady Workshop item folders, usually the Harmony item: search the folder steamapps\workshop\content±550 for runtime.log.
+[*]Bug reports: the Mod Configuration tab has a [i]Send Bug Report[/i] button. It runs a short self-test and opens a pre-filled GitHub issue in your browser.
+[*]Crash recovery (off by default): create an empty file named [i]auto-disable-enabled.flag[/i] in [i]Modules\ModReady[/i]. After a launch that crashed before the main menu, ModReady then turns off the mods that were not in your last working list. Delete the file to turn it off again.
+[/list]
+
+[size=4][b]Second-copy warning (new in 1.2.2)[/b][/size]
+Two copies of the same library in one game cause crashes and settings that do not save. At the main menu ModReady now looks for this and shows a pop-up if it finds one.
+[list]
+[*][b]The same module installed twice[/b], for example ModReady's Harmony in the Modules folder and another Harmony item from the Steam Workshop. Remove one: unsubscribe the extra item or delete its folder. The pop-up names the folder or Workshop item; the full path is in duplicate-libraries.log.
+[*][b]Another mod that loads its own copy[/b] of a library through its SubModule.xml. The pop-up names the mod. Turn that mod off, or ask its author to stop shipping the library file.
+[*]Mods that only carry a library file in their folder without loading it are common and usually harmless. They are listed in [i]duplicate-libraries.log[/i] (next to runtime.log) but do not trigger a pop-up.
+[*]Press [i]Hide until the list changes[/i] to stop the pop-up until something new is found.
+[/list]
+
+[size=4][b]Compatibility[/b][/size]
+[list]
+[*]Game versions: 1.4.0 to 1.5.7. Checked in game on 1.5.7 with War Sails.
+[*]Works with mods that need Harmony 2.4, UIExtenderEx 3.0 or older 2.x, ButterLib 2.12 or older 2.x, and MCM 5.13 or older 5.x.
+[*]Conflicts: the original BUTR Harmony, UIExtenderEx, ButterLib or MCM installed at the same time. Remove one set.
+[*]Mods that carry their own older copy of a library are named in the log. If one of them crashes, turn it off or ask its author to update.
+[/list]
+
+[size=4][b]FAQ[/b][/size]
+[spoiler]
+[b]Do I need BLSE?[/b] No. BLSE is optional. ModReady loads through the normal launcher.
+[b]Do I still need the original Harmony, ButterLib, UIExtenderEx and MCM?[/b] No. ModReady contains them. Having both is what the new warning looks for.
+[b]The pop-up says I have two copies. Which one do I keep?[/b] Keep the copy that the pop-up says to keep, which is the ModReady one if it is present. The pop-up names the copy to remove (folder name or Workshop item number); duplicate-libraries.log has the full path.
+[b]The launcher says a module is missing or greyed out.[/b] Make sure the four library modules and ModReady are all in the Modules folder and turned on.
+[b]I cannot move a module in the load order.[/b] The launcher keeps modules below the modules they depend on. The four libraries must stay above Native and above any mod that needs them. Move your content mods, not the libraries.
+[b]Not all settings appear in Mod Configuration.[/b] Only mods that register settings with MCM, or declare them in SubModule.xml, are listed. Check that the mod is turned on and that it needs MCM 5.x.
+[b]The game crashes on start with messages about DLLs that cannot load.[/b] Windows blocked the downloaded files. Right-click the zip, choose Properties and tick Unblock before you extract it, or use the Unblock DLLs mod. ModReady 1.0.6 and later also unblocks other mods' DLLs by itself.
+[b]Saving fails with "Cannot Create Save Data".[/b] The game shows this when one mod's data cannot be written into the save. A new campaign with ModReady and Diplomacy (with its War Sails patch) saved without errors on 1.5.7. If you get it: update your other mods to versions built for your game version, then turn mods off in halves to find the one that breaks saving. Post [i]runtime.log[/i] and your load order in the Posts tab. ModReady's SaveShield names the mod in the log when it can.
+[/spoiler]
+
+[size=4][b]Troubleshooting[/b][/size]
+[list]
+[*]Red screen or missing module: all four libraries and ModReady must be in [i]Modules[/i] and turned on in the launcher.
+[*]Crash at start: unblock the downloaded zip and its DLLs, then check [i]runtime.log[/i].
+[*]Still stuck: post in the Posts tab with your game version, Steam or Game Pass, your load order and [i]runtime.log[/i].
+[/list]
+
+[size=4][b]Licensing, source code and changes[/b][/size]
+ModReady is [b]MIT licensed[/b] and is [b]not affiliated with or endorsed by BUTR[/b].
+
+The modules with the IDs [i]Bannerlord.Harmony[/i], [i]Bannerlord.UIExtenderEx[/i], [i]Bannerlord.ButterLib[/i] and [i]Bannerlord.MBOptionScreen[/i] (MCM) are [b]clean-room re-implementations of those projects' public APIs[/b], written for ModReady so that mods built against those APIs load unchanged. They contain no BUTR source code and no BUTR binaries.
+
+[b]Source code: ModReady[/b]
+[list]
+[*]Framework, all four modules (the UIExtenderEx module is [i]src/ModReady.UIExtenderEx[/i]): [url=https://github.com/Trashpanda62/modready-framework]github.com/Trashpanda62/modready-framework[/url]
+[*]Release repo and changelog: [url=https://github.com/Trashpanda62/modready]github.com/Trashpanda62/modready[/url]
+[/list]
+[b]Source code: the original BUTR projects[/b] (separate projects under their own licences)
+[list]
+[*]Bannerlord.UIExtenderEx (LGPL-3.0): [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]github.com/BUTR/Bannerlord.UIExtenderEx[/url]
+[*]Bannerlord.ButterLib: [url=https://github.com/BUTR/Bannerlord.ButterLib]github.com/BUTR/Bannerlord.ButterLib[/url]
+[*]Bannerlord.MBOptionScreen (MCM): [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]github.com/BUTR/Bannerlord.MBOptionScreen[/url]
+[*]Bannerlord.Harmony: [url=https://github.com/BUTR/Bannerlord.Harmony]github.com/BUTR/Bannerlord.Harmony[/url]
+[/list]
+[b]Stated changes compared with the BUTR projects[/b]
+[list]
+[*]All four modules are new code, not modified copies. The DLL metadata reads Maxfield Management Group, ModReady, MIT.
+[*]Module versions end in .99 (Harmony 2.4.99, UIExtenderEx 3.0.99, ButterLib 2.12.99, MCM 5.13.99) so that mods which require the current BUTR versions accept them.
+[*]UIExtenderEx: covers the public 3.0 API (prefab extensions, view model mixins, mixin property-change notifications, private member access, command overrides). The [i][BUTRUnsafeAccessor][/i] binding and compiled-prefab runtimes are not implemented; mods that use them are named in runtime.log.
+[*]MCM: covers the public 5.13 API, including settings declared in a mod's SubModule.xml, which are read from and saved back to that file.
+[*]ButterLib: covers the public 2.12 API.
+[*]Harmony: ships the MIT-licensed Harmony library (Andreas Pardeike) with a ModReady loader module.
+[/list]
+[b]Third-party libraries redistributed[/b] (all MIT; notices in [i]Modules/ModReady/THIRD-PARTY-LICENSES.txt[/i] in the download): Harmony, Mono.Cecil, MonoMod, Newtonsoft.Json.
+
+[size=4][b]Credits[/b][/size]
+[list]
+[*]BUTR: authors of the original Harmony module, UIExtenderEx, ButterLib and MCM, which ModReady is compatible with.
+[*]Andreas Pardeike: Harmony.
+[*]Header art is AI generated. All screenshots are real game captures.
+[/list]
+ModReady is free. To support development or commission a mod: [url=https://www.patreon.com/Trashpanda62]Patreon[/url].

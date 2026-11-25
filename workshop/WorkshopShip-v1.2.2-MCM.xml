@@ -1,0 +1,29 @@
+<Tasks>
+    <GetItem>
+        <ItemId Value="3747620191"/>
+    </GetItem>
+    <UpdateItem>
+        <ModuleFolder Value="C:\dev\modready\dist\v1.2.2-ship\Modules\Bannerlord.MBOptionScreen"/>
+        <ItemDescription Value="[h1]ModReady - MCM[/h1]&#10;MCM (Mod Configuration Menu v5), the in-game settings screen mods register their options with. This item is one of the four ModReady dependency modules. Subscribe to all four: [url=https://steamcommunity.com/profiles/76561198087292666/myworkshopfiles/?appid=261550]the full ModReady set[/url].&#10;&#10;[h2]New in 1.2.2[/h2]&#10;[list]&#10;[*]Second-copy warning: at the main menu ModReady tells you if a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active, names it and says which one to remove.&#10;[/list]&#10;&#10;[h2]Install[/h2]&#10;[olist]&#10;[*]Subscribe to the four ModReady items: Harmony, UIExtenderEx, ButterLib and MCM.&#10;[*]In the launcher turn on the four modules, then your other mods. The launcher sorts them by their dependencies.&#10;[*]Do not also subscribe to the original BUTR items with the same names. Two copies of one module cause crashes.&#10;[/olist]&#10;&#10;[h2]Requirements and compatibility[/h2]&#10;[list]&#10;[*]Bannerlord single player, game version 1.4.0 to 1.5.7.&#10;[*]Nothing else is required. BLSE is optional.&#10;[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 (and older 2.x / 5.x versions) load without changes.&#10;[/list]&#10;&#10;[h2]FAQ[/h2]&#10;[b]A pop-up says I have two copies.[/b] Follow the pop-up: it names the copy to remove. Full details are in duplicate-libraries.log next to runtime.log.&#10;[b]Where is the log?[/b] runtime.log is in one of the ModReady item folders, usually the Harmony item: search steamapps/workshop/content/261550 for runtime.log.&#10;[b]Game Pass or GOG?[/b] Use the Nexus download: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]ModReady on Nexus[/url].&#10;&#10;[h2]Source code and licence[/h2]&#10;ModReady is MIT licensed and is not affiliated with or endorsed by BUTR. The four modules are new code written for ModReady that implements the public APIs of the BUTR projects. They contain no BUTR source or binaries.&#10;[list]&#10;[*][url=https://github.com/Trashpanda62/modready-framework]ModReady source[/url] and [url=https://github.com/Trashpanda62/modready]releases and changelog[/url]&#10;[*]Original projects: [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]UIExtenderEx (LGPL-3.0)[/url], [url=https://github.com/BUTR/Bannerlord.ButterLib]ButterLib[/url], [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]MCM[/url], [url=https://github.com/BUTR/Bannerlord.Harmony]Harmony module[/url]&#10;[*]Stated changes: all four modules are new code, not modified copies; module versions end in .99 so mods that require the current BUTR versions accept them. Full list on the [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url].&#10;[/list]&#10;&#10;[h2]Credits[/h2]&#10;BUTR wrote the original frameworks. Harmony is by Andreas Pardeike (MIT). [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url] / [url=https://www.patreon.com/Trashpanda62]Patreon[/url]&#10;"/>
+        <ChangeNotes Value="ModReady v1.2.2&#10;- Second-copy warning. At the main menu ModReady checks whether a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active. If so, a pop-up names the copy and says which one to remove or turn off. The full list is written to runtime.log and to duplicate-libraries.log next to it.&#10;- The version shown in the self-test report, the runtime.log header and the Send Bug Report text is now the ModReady release number (1.2.2). It used to show an internal library number.&#10;- The log message about crash recovery now tells you the right step: create the empty file auto-disable-enabled.flag in Modules\ModReady. It used to name a button that does not exist.&#10;- Second-copy warning accuracy: a mod that is ticked only for multiplayer is no longer counted as enabled in the singleplayer list, a backup folder inside Modules is no longer counted as a second copy, and a link to the same folder is not counted twice.&#10;- The second-copy pop-up waits for the main menu. It no longer appears over the intro video.&#10;- The pop-up names the folder that holds duplicate-libraries.log.&#10;- The self-test (Send Bug Report) keeps only the 2 newest settings backups and removes older ones in the background. Before, the backups piled up in Documents\Mount and Blade II Bannerlord\Configs\ModSettings and every run got slower." />
+        <Image Value="C:\dev\modready\workshop\ModReady-MCM-thumb.png"/>
+        <Visibility Value="Public"/>
+        <Tags>
+            <Tag Value="Utility" />
+            <Tag Value="Native" />
+            <Tag Value="Singleplayer" />
+            <Tag Value="Multiplayer" />
+            <Tag Value="v1.4.6" />
+            <Tag Value="v1.4.7" />
+            <Tag Value="v1.4.8" />
+            <Tag Value="v1.5.0" />
+            <Tag Value="v1.5.1" />
+            <Tag Value="v1.5.2" />
+            <Tag Value="v1.5.3" />
+            <Tag Value="v1.5.4" />
+            <Tag Value="v1.5.5" />
+            <Tag Value="v1.5.6" />
+            <Tag Value="v1.5.7" />
+        </Tags>
+    </UpdateItem>
+</Tasks>

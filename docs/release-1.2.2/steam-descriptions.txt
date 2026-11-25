@@ -1,0 +1,168 @@
+### ModReady - Harmony (item 3747619959)
+
+[h1]ModReady - Harmony[/h1]
+Harmony 2, the runtime patcher almost every mod that changes game methods needs. This item is one of the four ModReady dependency modules. Subscribe to all four: [url=https://steamcommunity.com/profiles/76561198087292666/myworkshopfiles/?appid=261550]the full ModReady set[/url].
+
+[h2]New in 1.2.2[/h2]
+[list]
+[*]Second-copy warning: at the main menu ModReady tells you if a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active, names it and says which one to remove.
+[/list]
+
+[h2]Install[/h2]
+[olist]
+[*]Subscribe to the four ModReady items: Harmony, UIExtenderEx, ButterLib and MCM.
+[*]In the launcher turn on the four modules, then your other mods. The launcher sorts them by their dependencies.
+[*]Do not also subscribe to the original BUTR items with the same names. Two copies of one module cause crashes.
+[/olist]
+
+[h2]Requirements and compatibility[/h2]
+[list]
+[*]Bannerlord single player, game version 1.4.0 to 1.5.7.
+[*]Nothing else is required. BLSE is optional.
+[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 (and older 2.x / 5.x versions) load without changes.
+[/list]
+
+[h2]FAQ[/h2]
+[b]A pop-up says I have two copies.[/b] Follow the pop-up: it names the copy to remove. Full details are in duplicate-libraries.log next to runtime.log.
+[b]Where is the log?[/b] runtime.log is in one of the ModReady item folders, usually the Harmony item: search steamapps/workshop/content/261550 for runtime.log.
+[b]Game Pass or GOG?[/b] Use the Nexus download: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]ModReady on Nexus[/url].
+
+[h2]Source code and licence[/h2]
+ModReady is MIT licensed and is not affiliated with or endorsed by BUTR. The four modules are new code written for ModReady that implements the public APIs of the BUTR projects. They contain no BUTR source or binaries.
+[list]
+[*][url=https://github.com/Trashpanda62/modready-framework]ModReady source[/url] and [url=https://github.com/Trashpanda62/modready]releases and changelog[/url]
+[*]Original projects: [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]UIExtenderEx (LGPL-3.0)[/url], [url=https://github.com/BUTR/Bannerlord.ButterLib]ButterLib[/url], [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]MCM[/url], [url=https://github.com/BUTR/Bannerlord.Harmony]Harmony module[/url]
+[*]Stated changes: all four modules are new code, not modified copies; module versions end in .99 so mods that require the current BUTR versions accept them. Full list on the [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url].
+[/list]
+
+[h2]Credits[/h2]
+BUTR wrote the original frameworks. Harmony is by Andreas Pardeike (MIT). [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url] / [url=https://www.patreon.com/Trashpanda62]Patreon[/url]
+
+
+=========================================
+
+### ModReady - UIExtenderEx (item 3747620095)
+
+[h1]ModReady - UIExtenderEx[/h1]
+UIExtenderEx, the library mods use to add or change menus and panels. This item is one of the four ModReady dependency modules. Subscribe to all four: [url=https://steamcommunity.com/profiles/76561198087292666/myworkshopfiles/?appid=261550]the full ModReady set[/url].
+
+[h2]New in 1.2.2[/h2]
+[list]
+[*]Second-copy warning: at the main menu ModReady tells you if a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active, names it and says which one to remove.
+[/list]
+
+[h2]Install[/h2]
+[olist]
+[*]Subscribe to the four ModReady items: Harmony, UIExtenderEx, ButterLib and MCM.
+[*]In the launcher turn on the four modules, then your other mods. The launcher sorts them by their dependencies.
+[*]Do not also subscribe to the original BUTR items with the same names. Two copies of one module cause crashes.
+[/olist]
+
+[h2]Requirements and compatibility[/h2]
+[list]
+[*]Bannerlord single player, game version 1.4.0 to 1.5.7.
+[*]Nothing else is required. BLSE is optional.
+[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 (and older 2.x / 5.x versions) load without changes.
+[/list]
+
+[h2]FAQ[/h2]
+[b]A pop-up says I have two copies.[/b] Follow the pop-up: it names the copy to remove. Full details are in duplicate-libraries.log next to runtime.log.
+[b]Where is the log?[/b] runtime.log is in one of the ModReady item folders, usually the Harmony item: search steamapps/workshop/content/261550 for runtime.log.
+[b]Game Pass or GOG?[/b] Use the Nexus download: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]ModReady on Nexus[/url].
+
+[h2]Source code and licence[/h2]
+ModReady is MIT licensed and is not affiliated with or endorsed by BUTR. The four modules are new code written for ModReady that implements the public APIs of the BUTR projects. They contain no BUTR source or binaries.
+[list]
+[*][url=https://github.com/Trashpanda62/modready-framework]ModReady source[/url] and [url=https://github.com/Trashpanda62/modready]releases and changelog[/url]
+[*]Original projects: [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]UIExtenderEx (LGPL-3.0)[/url], [url=https://github.com/BUTR/Bannerlord.ButterLib]ButterLib[/url], [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]MCM[/url], [url=https://github.com/BUTR/Bannerlord.Harmony]Harmony module[/url]
+[*]Stated changes: all four modules are new code, not modified copies; module versions end in .99 so mods that require the current BUTR versions accept them. Full list on the [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url].
+[/list]
+
+[h2]Credits[/h2]
+BUTR wrote the original frameworks. Harmony is by Andreas Pardeike (MIT). [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url] / [url=https://www.patreon.com/Trashpanda62]Patreon[/url]
+
+
+=========================================
+
+### ModReady - ButterLib (item 3747620149)
+
+[h1]ModReady - ButterLib[/h1]
+ButterLib, the utility library many mods are built on. This item is one of the four ModReady dependency modules. Subscribe to all four: [url=https://steamcommunity.com/profiles/76561198087292666/myworkshopfiles/?appid=261550]the full ModReady set[/url].
+
+[h2]New in 1.2.2[/h2]
+[list]
+[*]Second-copy warning: at the main menu ModReady tells you if a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active, names it and says which one to remove.
+[/list]
+
+[h2]Install[/h2]
+[olist]
+[*]Subscribe to the four ModReady items: Harmony, UIExtenderEx, ButterLib and MCM.
+[*]In the launcher turn on the four modules, then your other mods. The launcher sorts them by their dependencies.
+[*]Do not also subscribe to the original BUTR items with the same names. Two copies of one module cause crashes.
+[/olist]
+
+[h2]Requirements and compatibility[/h2]
+[list]
+[*]Bannerlord single player, game version 1.4.0 to 1.5.7.
+[*]Nothing else is required. BLSE is optional.
+[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 (and older 2.x / 5.x versions) load without changes.
+[/list]
+
+[h2]FAQ[/h2]
+[b]A pop-up says I have two copies.[/b] Follow the pop-up: it names the copy to remove. Full details are in duplicate-libraries.log next to runtime.log.
+[b]Where is the log?[/b] runtime.log is in one of the ModReady item folders, usually the Harmony item: search steamapps/workshop/content/261550 for runtime.log.
+[b]Game Pass or GOG?[/b] Use the Nexus download: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]ModReady on Nexus[/url].
+
+[h2]Source code and licence[/h2]
+ModReady is MIT licensed and is not affiliated with or endorsed by BUTR. The four modules are new code written for ModReady that implements the public APIs of the BUTR projects. They contain no BUTR source or binaries.
+[list]
+[*][url=https://github.com/Trashpanda62/modready-framework]ModReady source[/url] and [url=https://github.com/Trashpanda62/modready]releases and changelog[/url]
+[*]Original projects: [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]UIExtenderEx (LGPL-3.0)[/url], [url=https://github.com/BUTR/Bannerlord.ButterLib]ButterLib[/url], [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]MCM[/url], [url=https://github.com/BUTR/Bannerlord.Harmony]Harmony module[/url]
+[*]Stated changes: all four modules are new code, not modified copies; module versions end in .99 so mods that require the current BUTR versions accept them. Full list on the [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url].
+[/list]
+
+[h2]Credits[/h2]
+BUTR wrote the original frameworks. Harmony is by Andreas Pardeike (MIT). [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url] / [url=https://www.patreon.com/Trashpanda62]Patreon[/url]
+
+
+=========================================
+
+### ModReady - MCM (item 3747620191)
+
+[h1]ModReady - MCM[/h1]
+MCM (Mod Configuration Menu v5), the in-game settings screen mods register their options with. This item is one of the four ModReady dependency modules. Subscribe to all four: [url=https://steamcommunity.com/profiles/76561198087292666/myworkshopfiles/?appid=261550]the full ModReady set[/url].
+
+[h2]New in 1.2.2[/h2]
+[list]
+[*]Second-copy warning: at the main menu ModReady tells you if a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active, names it and says which one to remove.
+[/list]
+
+[h2]Install[/h2]
+[olist]
+[*]Subscribe to the four ModReady items: Harmony, UIExtenderEx, ButterLib and MCM.
+[*]In the launcher turn on the four modules, then your other mods. The launcher sorts them by their dependencies.
+[*]Do not also subscribe to the original BUTR items with the same names. Two copies of one module cause crashes.
+[/olist]
+
+[h2]Requirements and compatibility[/h2]
+[list]
+[*]Bannerlord single player, game version 1.4.0 to 1.5.7.
+[*]Nothing else is required. BLSE is optional.
+[*]Mods built for Harmony 2.4, UIExtenderEx 3.0, ButterLib 2.12 and MCM 5.13 (and older 2.x / 5.x versions) load without changes.
+[/list]
+
+[h2]FAQ[/h2]
+[b]A pop-up says I have two copies.[/b] Follow the pop-up: it names the copy to remove. Full details are in duplicate-libraries.log next to runtime.log.
+[b]Where is the log?[/b] runtime.log is in one of the ModReady item folders, usually the Harmony item: search steamapps/workshop/content/261550 for runtime.log.
+[b]Game Pass or GOG?[/b] Use the Nexus download: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]ModReady on Nexus[/url].
+
+[h2]Source code and licence[/h2]
+ModReady is MIT licensed and is not affiliated with or endorsed by BUTR. The four modules are new code written for ModReady that implements the public APIs of the BUTR projects. They contain no BUTR source or binaries.
+[list]
+[*][url=https://github.com/Trashpanda62/modready-framework]ModReady source[/url] and [url=https://github.com/Trashpanda62/modready]releases and changelog[/url]
+[*]Original projects: [url=https://github.com/BUTR/Bannerlord.UIExtenderEx]UIExtenderEx (LGPL-3.0)[/url], [url=https://github.com/BUTR/Bannerlord.ButterLib]ButterLib[/url], [url=https://github.com/BUTR/Bannerlord.MBOptionScreen]MCM[/url], [url=https://github.com/BUTR/Bannerlord.Harmony]Harmony module[/url]
+[*]Stated changes: all four modules are new code, not modified copies; module versions end in .99 so mods that require the current BUTR versions accept them. Full list on the [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url].
+[/list]
+
+[h2]Credits[/h2]
+BUTR wrote the original frameworks. Harmony is by Andreas Pardeike (MIT). [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11274]Nexus page[/url] / [url=https://www.patreon.com/Trashpanda62]Patreon[/url]
