@@ -1,18 +1,21 @@
-ModReady release status
+﻿ModReady release status
 =======================
 Version in work: 1.2.2
-Status: HELD for approved feature work 2026-11-25
+Status: READY (not uploaded). Was held for approved feature work 2026-11-25; passes finished 2026-11-26.
 Shipped: Steam Workshop 1.2.1. Nexus page still shows V1.1.0 (hidden under moderation since July).
 Nothing for 1.2.2 has been uploaded to Nexus, Steam Workshop or GitHub.
 (Only the parent flips this status after the final check.)
 
-Final package (built 2026-11-25 15:14, framework commit at HEAD, 1.2.2):
-  C:\dev\modready\framework\dist\ModReady-v1.2.2.zip              sha256 a58353a7351e68700ee60b472984137ac7068cd042d719b64b1a6bb7529b5190
-  C:\dev\modready\framework\dist\ModReady-Harmony-v1.2.2.zip      sha256 969c7a65a6900fbfe498e764ec04df760ea62364789cb40004b87c50fe380d64
-  C:\dev\modready\framework\dist\ModReady-UIExtenderEx-v1.2.2.zip sha256 c43e2624685097502bdd27f5a4b28d12e98fc684671d5df50299486b5464b806
-  C:\dev\modready\framework\dist\ModReady-ButterLib-v1.2.2.zip    sha256 34b53297bec9f7e11ae005669b7ff8cf397fae18a559f57f089ef3df224dc409
-  C:\dev\modready\framework\dist\ModReady-MCM-v1.2.2.zip          sha256 5da71ceff7d5445521fdc92249dcb74d9c6ddea6f6c6d0bbbb244a401be95d29
+Final package (rebuilt 2026-11-26 11:37 (round 8), framework commit at HEAD, 1.2.2):
+  C:\dev\modready\framework\dist\ModReady-v1.2.2.zip              sha256 667afc87b87a7082129a36f8da84f69e3db419f4d5ec817ccada5766b7080be7
+  C:\dev\modready\framework\dist\ModReady-Harmony-v1.2.2.zip      sha256 665b01c942e094e8d129d4647684cb9244c17a75e8cae108f99643a330fc1b1d
+  C:\dev\modready\framework\dist\ModReady-UIExtenderEx-v1.2.2.zip sha256 9feb373eabf6cb9e7057c7ea711010eaedc80d2b80bec3b8949f3e7759a6e356
+  C:\dev\modready\framework\dist\ModReady-ButterLib-v1.2.2.zip    sha256 bbf26e14e17076dc86c744012aef5e16159a594417c4aaebc0eacae94a274de1
+  C:\dev\modready\framework\dist\ModReady-MCM-v1.2.2.zip          sha256 119956214dfea8626bc1567c24cc9f99ccb5a85a1ad0bc945166468b9f17b8f7
 Workshop ship folder (Modules of the zip above): C:\dev\modready\dist\v1.2.2-ship\Modules
 Workshop ship XMLs: C:\dev\modready\workshop\WorkshopShip-v1.2.2-{Harmony,UIExtenderEx,ButterLib,MCM}.xml (not uploaded)
 Release texts: C:\dev\modready\docs\release-1.2.2\ (Nexus description, changelog, summary and file texts, Steam texts, GitHub notes, 6 real screenshots, 16:9 header)
 Module versions: Harmony v2.4.99.0, UIExtenderEx v3.0.99.0, ButterLib v2.12.99.0, MCM v5.13.99.0, ModReady v1.2.2. Module IDs unchanged.
+check: {"result": "PASS", "zip_sha256": "667afc87b87a7082129a36f8da84f69e3db419f4d5ec817ccada5766b7080be7", "at": "2026-11-26 12:20 CT", "by": "opus-low"}
+first check (build a58353a7...) FAILED on a mangled path, doubled word in the pop-up, and no video; first two fixed and rebuilt, video is a gap (no safe recording), judged not a blocker.
+

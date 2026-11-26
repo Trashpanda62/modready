@@ -35,7 +35,7 @@ If a mod shows a red screen that says Harmony, ButterLib, UIExtenderEx or MCM is
 [size=4][b]How to use[/b][/size]
 [list]
 [*]Settings: in the game open [i]Options[/i], then the [i]Mod Configuration[/i] tab. Every mod that registers settings with MCM appears there.
-[*]Logs: [i]Modules\Bannerlord.Harmony\runtime.log[/i] in your Bannerlord folder. Steam Workshop installs keep it in one of the ModReady Workshop item folders, usually the Harmony item: search the folder steamapps\workshop\content±550 for runtime.log.
+[*]Logs: [i]Modules\Bannerlord.Harmony\runtime.log[/i] in your Bannerlord folder. Steam Workshop installs keep it in one of the ModReady Workshop item folders, usually the Harmony item: search the folder steamapps\workshop\content\261550 for runtime.log.
 [*]Bug reports: the Mod Configuration tab has a [i]Send Bug Report[/i] button. It runs a short self-test and opens a pre-filled GitHub issue in your browser.
 [*]Crash recovery (off by default): create an empty file named [i]auto-disable-enabled.flag[/i] in [i]Modules\ModReady[/i]. After a launch that crashed before the main menu, ModReady then turns off the mods that were not in your last working list. Delete the file to turn it off again.
 [/list]
