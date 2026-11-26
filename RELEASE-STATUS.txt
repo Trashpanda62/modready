@@ -1,7 +1,7 @@
 ModReady release status
 =======================
 Version in work: 1.2.2
-Status: nexus uploaded 2026-11-26 (Steam Workshop pending)
+Status: UPLOADED 2026-11-26 (Nexus 11274 file 12:30 CT, Steam Workshop 4 items 12:33-12:34 CT). Nexus page still under moderation.
 Shipped: Steam Workshop 1.2.1. Nexus page still shows V1.1.0 (hidden under moderation since July).
 Nothing for 1.2.2 has been uploaded to Nexus, Steam Workshop or GitHub.
 (Only the parent flips this status after the final check.)
