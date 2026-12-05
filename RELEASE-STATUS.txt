@@ -1,9 +1,9 @@
 ModReady release status
 =======================
-Version in work: 1.2.2
-Status: UPLOADED 2026-11-26 (Nexus 11274 file 12:30 CT, Steam Workshop 4 items 12:33-12:34 CT). Nexus page still under moderation.
-Shipped: Steam Workshop 1.2.1. Nexus page still shows V1.1.0 (hidden under moderation since July).
-Nothing for 1.2.2 has been uploaded to Nexus, Steam Workshop or GitHub.
+Version in work: 1.2.2 (Nexus file revision 1.2.2.1)
+Status: 2026-12-05: Nexus 11274 main file 1.2.2.1 uploaded 11:51 CT and confirmed on the public API; description, credits and permission fields updated to match the licences. Page still under moderation.
+1.2.2.1 = the 1.2.2 program files byte for byte, completed THIRD-PARTY-LICENSES.txt. GitHub release v1.2.2.1 (5 zips) published; zips in release-zips-1.2.2.1\.
+Steam Workshop: 4 items of 1.2.2 uploaded 2026-11-26. They do not carry the completed notice yet (needs a Workshop upload).
 (Only the parent flips this status after the final check.)
 
 Final package (rebuilt 2026-11-26 11:37 (round 8), framework commit at HEAD, 1.2.2):
