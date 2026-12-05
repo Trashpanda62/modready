@@ -1,0 +1,16 @@
+File version for all five files: 1.2.2.1
+
+Main file ModReady-v1.2.2.1.zip:
+Harmony, UIExtenderEx, ButterLib, MCM + ModReady in one install. 1.2.2.1 completes the licence notices; program files are the same as 1.2.2. Extract Modules into your Bannerlord folder and enable all five.
+
+Optional file ModReady-Harmony-v1.2.2.1.zip:
+Harmony module only, for players who already have the other three. Adds the licence notices; program files are the same as 1.2.2. Extract Modules into your Bannerlord folder and enable it.
+
+Optional file ModReady-UIExtenderEx-v1.2.2.1.zip:
+UIExtenderEx module only, for players who already have the other three. Adds the licence notices; program files are the same as 1.2.2. Extract Modules into your Bannerlord folder and enable it.
+
+Optional file ModReady-ButterLib-v1.2.2.1.zip:
+ButterLib module only, for players who already have the other three. Adds the licence notices; program files are the same as 1.2.2. Extract Modules into your Bannerlord folder and enable it.
+
+Optional file ModReady-MCM-v1.2.2.1.zip:
+MCM module only, for players who already have the other three. Adds the licence notices; program files are the same as 1.2.2. Extract Modules into your Bannerlord folder and enable it.

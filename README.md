@@ -82,5 +82,7 @@ no BUTR source or binaries. Source: https://github.com/Trashpanda62/modready-fra
 Original projects (separate, own licences): https://github.com/BUTR/Bannerlord.UIExtenderEx
 (LGPL-3.0), https://github.com/BUTR/Bannerlord.ButterLib,
 https://github.com/BUTR/Bannerlord.MBOptionScreen, https://github.com/BUTR/Bannerlord.Harmony .
-The redistributed libraries (0Harmony, Mono.Cecil, MonoMod.\*, Newtonsoft.Json) are MIT;
-notices ship in `Modules/ModReady/THIRD-PARTY-LICENSES.txt` in the download.
+The redistributed third-party libraries are under the MIT License or the Apache License 2.0
+(Serilog, Microsoft.Extensions.*). Their notices and licence texts ship in
+`THIRD-PARTY-LICENSES.txt` inside the downloads, and are published at
+https://github.com/Trashpanda62/modready-framework/blob/main/THIRD-PARTY-LICENSES.txt .

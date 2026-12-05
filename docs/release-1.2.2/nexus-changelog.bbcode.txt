@@ -1,3 +1,9 @@
+[b]v1.2.2.1[/b]
+[list]
+[*]Licence notices completed. THIRD-PARTY-LICENSES.txt now lists every third-party library in the download, with the MIT and Apache 2.0 licence texts. The single-module zips now include it too.
+[*]The program files are the same as 1.2.2. The game still shows 1.2.2.
+[/list]
+
 [b]v1.2.2[/b]
 [list]
 [*]Second-copy warning. At the main menu ModReady checks whether a second copy of Harmony, UIExtenderEx, ButterLib or MCM is active. If so, a pop-up names the copy and says which one to remove or turn off. The full list is written to runtime.log and to duplicate-libraries.log next to it.

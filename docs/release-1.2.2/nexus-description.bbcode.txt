@@ -21,7 +21,7 @@ If a mod shows a red screen that says Harmony, ButterLib, UIExtenderEx or MCM is
 
 [size=4][b]Installation (manual)[/b][/size]
 [list=1]
-[*]Download [i]ModReady-v1.2.2.zip[/i] from the Files tab.
+[*]Download [i]ModReady-v1.2.2.1.zip[/i] from the Files tab.
 [*]Open the zip. Copy its [i]Modules[/i] folder into your Bannerlord folder (the one that contains [i]bin[/i] and [i]Modules[/i]). Merge when asked.
 [*]If Windows blocked the zip, right-click it, choose Properties and tick Unblock before extracting.
 [*]Start the launcher. Turn on [i]Harmony[/i], [i]UIExtenderEx[/i], [i]ButterLib[/i], [i]MCM[/i] and [i]ModReady[/i]. The launcher sorts them by their dependencies, so the four libraries end up above your other mods.
@@ -102,7 +102,11 @@ The modules with the IDs [i]Bannerlord.Harmony[/i], [i]Bannerlord.UIExtenderEx[/
 [*]ButterLib: covers the public 2.12 API.
 [*]Harmony: ships the MIT-licensed Harmony library (Andreas Pardeike) with a ModReady loader module.
 [/list]
-[b]Third-party libraries redistributed[/b] (all MIT; notices in [i]Modules/ModReady/THIRD-PARTY-LICENSES.txt[/i] in the download): Harmony, Mono.Cecil, MonoMod, Newtonsoft.Json.
+[b]Third-party libraries redistributed[/b] (notices and licence texts are in the file [i]THIRD-PARTY-LICENSES.txt[/i] inside the download, and [url=https://github.com/Trashpanda62/modready-framework/blob/main/THIRD-PARTY-LICENSES.txt]on GitHub[/url]):
+[list]
+[*]MIT License: Harmony (Andreas Pardeike), Mono.Cecil (Jb Evain, Novell), MonoMod (0x0ade, DaNike), iced (iced project), Newtonsoft.Json (James Newton-King), System.ValueTuple and System.Runtime.CompilerServices.Unsafe (.NET Foundation).
+[*]Apache License 2.0: Serilog (Serilog Contributors), Microsoft.Extensions.DependencyInjection, Logging, Options and Primitives (.NET Foundation).
+[/list]
 
 [size=4][b]Credits[/b][/size]
 [list]
